@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/project-cover.svg" width="100%" alt="CLOUD / DEPLOYMENT — INFRASTRUCTURE"/>
+<img src="./assets/project-cover.gif" width="100%" alt="CLOUD / DEPLOYMENT — INFRASTRUCTURE"/>
 
 [ PROJECT OVERVIEW ](./) &nbsp; · &nbsp; [ SOURCE CODE ](https://github.com/rahulbonkur/nginx-terraform-jenkins) &nbsp; · &nbsp; [ AUTHOR ](https://github.com/rahulbonkur)
 
@@ -93,6 +93,6 @@ Maintained by **Rahul Bonkur**.
 
 <div align="center">
 
-<img src="./assets/project-footer.svg" width="100%" alt="INFRASTRUCTURE footer"/>
+<img src="./assets/project-footer.gif" width="100%" alt="INFRASTRUCTURE footer"/>
 
 </div>
