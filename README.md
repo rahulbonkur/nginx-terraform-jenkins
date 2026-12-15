@@ -1,4 +1,12 @@
-# AWS EC2 Portfolio Deployment with Terraform & Jenkins
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090d1a,50:172554,100:00d9ff&text=CLOUD%20PORTFOLIO%20DEPLOYMENT&fontColor=ffffff&fontSize=34&fontAlignY=40&desc=AWS%20EC2%20%E2%80%A2%20TERRAFORM%20%E2%80%A2%20JENKINS&descAlignY=60&animation=fadeIn&stroke=00d9ff&strokeWidth=1" width="100%" alt="CLOUD PORTFOLIO DEPLOYMENT"/>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-rahulbonkur-0b1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahulbonkur) [![Explore](https://img.shields.io/badge/EXPLORE-SOURCE%20CODE-111827?style=for-the-badge&logo=github&logoColor=00d9ff)](https://github.com/rahulbonkur/nginx-terraform-jenkins)
+
+</div>
+
+---
 
 ![AWS](https://img.shields.io/badge/Cloud-AWS-232F3E?logo=amazonaws&logoColor=white)
 ![Terraform](https://img.shields.io/badge/IaC-Terraform-7B42BC?logo=terraform&logoColor=white)
