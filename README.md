@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&height=245&section=header&text=CLOUD%20PORTFOLIO%20DEPLOYMENT&fontSize=32&fontColor=ffffff&fontAlignY=40&desc=AWS%20%E2%80%A2%20TERRAFORM%20%E2%80%A2%20JENKINS&descSize=13&descAlignY=60&animation=fadeIn&color=0:071b18,35:10b981,70:06b6d4,100:a3e635&stroke=10b981&strokeWidth=1" width="100%" alt="CLOUD PORTFOLIO DEPLOYMENT"/>
+![WEB DELIVERY](https://img.shields.io/badge/INFRASTRUCTURE%2520%2F%252004-0F766E?style=flat-square&labelColor=111827)
 
-[![SOURCE](https://img.shields.io/badge/SOURCE%20CODE-0b1020?style=for-the-badge&logo=github&logoColor=a3e635)](https://github.com/rahulbonkur/nginx-terraform-jenkins) &nbsp; [![ENGINEER](https://img.shields.io/badge/ENGINEER-RAHUL%20BONKUR-111827?style=for-the-badge&logo=github&logoColor=10b981)](https://github.com/rahulbonkur)
+# Cloud Portfolio Deployment
+
+**AWS  ·  TERRAFORM  ·  JENKINS**
+
+[Overview](#) &nbsp;·&nbsp; [Source code](https://github.com/rahulbonkur/nginx-terraform-jenkins) &nbsp;·&nbsp; [Author](https://github.com/rahulbonkur)
 
 </div>
 
