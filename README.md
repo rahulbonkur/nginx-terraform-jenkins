@@ -1,12 +1,8 @@
 <div align="center">
 
-![WEB DELIVERY](https://img.shields.io/badge/INFRASTRUCTURE%2520%2F%252004-0F766E?style=flat-square&labelColor=111827)
+<img src="./assets/project-cover.svg" width="100%" alt="CLOUD / DEPLOYMENT — INFRASTRUCTURE"/>
 
-# Cloud Portfolio Deployment
-
-**AWS  ·  TERRAFORM  ·  JENKINS**
-
-[Overview](#) &nbsp;·&nbsp; [Source code](https://github.com/rahulbonkur/nginx-terraform-jenkins) &nbsp;·&nbsp; [Author](https://github.com/rahulbonkur)
+[ PROJECT OVERVIEW ](./) &nbsp; · &nbsp; [ SOURCE CODE ](https://github.com/rahulbonkur/nginx-terraform-jenkins) &nbsp; · &nbsp; [ AUTHOR ](https://github.com/rahulbonkur)
 
 </div>
 
@@ -91,3 +87,12 @@ terraform destroy
 
 ---
 Maintained by **Rahul Bonkur**.
+
+
+---
+
+<div align="center">
+
+<img src="./assets/project-footer.svg" width="100%" alt="INFRASTRUCTURE footer"/>
+
+</div>
