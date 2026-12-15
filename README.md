@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090d1a,50:172554,100:00d9ff&text=CLOUD%20PORTFOLIO%20DEPLOYMENT&fontColor=ffffff&fontSize=34&fontAlignY=40&desc=AWS%20EC2%20%E2%80%A2%20TERRAFORM%20%E2%80%A2%20JENKINS&descAlignY=60&animation=fadeIn&stroke=00d9ff&strokeWidth=1" width="100%" alt="CLOUD PORTFOLIO DEPLOYMENT"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&section=header&text=CLOUD%20PORTFOLIO%20DEPLOYMENT&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=AWS%20%20%E2%80%A2%20%20TERRAFORM%20%20%E2%80%A2%20%20JENKINS&descSize=14&descAlignY=58&animation=twinkling&color=0:050816,18:00e5ff,48:2563eb,78:a855f7,100:090b1a&stroke=00e5ff&strokeWidth=2" width="100%" alt="CLOUD PORTFOLIO DEPLOYMENT"/>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-rahulbonkur-0b1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahulbonkur) [![Explore](https://img.shields.io/badge/EXPLORE-SOURCE%20CODE-111827?style=for-the-badge&logo=github&logoColor=00d9ff)](https://github.com/rahulbonkur/nginx-terraform-jenkins)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=900&color=00e5ff&center=true&vCenter=true&width=760&lines=AWS%20%20%E2%80%A2%20%20TERRAFORM%20%20%E2%80%A2%20%20JENKINS" alt="Animated project tagline"/>
+
+[![GitHub](https://img.shields.io/badge/OPEN%20SOURCE-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahulbonkur/nginx-terraform-jenkins) [![Profile](https://img.shields.io/badge/ENGINEER-RAHUL%20BONKUR-111827?style=for-the-badge&logo=github&logoColor=00e5ff)](https://github.com/rahulbonkur)
 
 </div>
 
